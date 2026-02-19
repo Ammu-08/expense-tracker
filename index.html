@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💎 Money Manager</h1>
+        
+        <!-- Balance Summary -->
+        <div class="balance-container">
+            <div class="balance-card">
+                <h3>Current Balance</h3>
+                <p id="balance" class="balance-amount">₹0.00</p>
+            </div>
+        </div>
+        
+        <!-- Income & Expense Summary -->
+        <div class="summary-container">
+            <div class="summary-card income-card">
+                <h4>Income</h4>
+                <p id="income" class="income-amount">₹0.00</p>
+            </div>
+            <div class="summary-card expense-card">
+                <h4>Expenses</h4>
+                <p id="expense" class="expense-amount">₹0.00</p>
+            </div>
+        </div>
+        
+        <!-- Add Transaction Form -->
+        <div class="form-container">
+            <h3>Add New Transaction</h3>
+            <form id="transactionForm">
+                <div class="form-group">
+                    <input type="text" id="description" placeholder="Description (e.g., Salary, Groceries)" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="number" id="amount" placeholder="Amount" step="0.01" required>
+                </div>
+                
+                <div class="form-group radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="type" value="income" checked>
+                        <span class="radio-custom income">Income</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="type" value="expense">
+                        <span class="radio-custom expense">Expense</span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn-add">Add Transaction</button>
+            </form>
+        </div>
+        
+        <!-- Transaction History -->
+        <div class="history-container">
+            <h3>Transaction History</h3>
+            <ul id="transactionList" class="transaction-list"></ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
